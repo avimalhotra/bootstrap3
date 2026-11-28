@@ -1,0 +1,43 @@
+html{
+     --bg-header:#37517e;
+     --accent-color:#47b2e4;
+     --contrast-color:#fff;
+}
+
+
+.wrap-1{
+     background: var(--bg-header);
+     color: #fff;
+}
+
+nav a{ text-decoration: none; color: inherit; display: inline-block; padding: 5px 10px;}
+.getstarted{ color: var(--contrast-color);
+    background: var(--accent-color);
+    font-size: 14px;
+    padding: 8px 25px;
+    margin: 0 0 0 30px;
+    border-radius: 50px; 
+    border: none;
+}
+.watch{ color: var(--contrast-color);
+    background: none;
+    font-size: 14px;
+    padding: 8px 25px;
+    margin: 0 0 0 30px;
+    border-radius: 50px; 
+    border: none;
+}
+
+.banner img{animation: up-down 2s ease-in-out infinite alternate-reverse both;}
+
+@keyframes up-down{
+     0%{ transform: translateY(10px);}
+     1000%{ transform: translateY(-10px);}
+}
+
+.clients{ background: #eee;}
+
+.about{ background: #fff;}
+
+.why-us{ background: #eee; }
+.accordion-item{ margin: 1rem 0;}

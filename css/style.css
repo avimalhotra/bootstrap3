@@ -12,7 +12,7 @@ html{
 
 nav a{ text-decoration: none; color: inherit; display: inline-block; padding: 5px 10px;}
 .getstarted{ color: var(--contrast-color);
-    background: var(--accent-color);
+    background: #185bd6;
     font-size: 14px;
     padding: 8px 25px;
     margin: 0 0 0 30px;
@@ -41,3 +41,5 @@ nav a{ text-decoration: none; color: inherit; display: inline-block; padding: 5p
 
 .why-us{ background: #eee; }
 .accordion-item{ margin: 1rem 0;}
+
+footer{ background: var(--bg-header); color: var(--contrast-color);}
